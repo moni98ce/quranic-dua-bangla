@@ -7,7 +7,7 @@
   function draw() {
     box.dataset.state = ready ? 'ready' : failure ? 'error' : 'waiting';
     label.textContent = ready ? (navigator.onLine ? 'অফলাইনে ব্যবহারের জন্য প্রস্তুত' : 'অফলাইন মোড চালু') : failure ? 'অফলাইন সুবিধা এখনও প্রস্তুত নয়' : 'অফলাইনের জন্য সংরক্ষণ করা হচ্ছে…';
-    info.textContent = ready ? '১৬৫টি এন্ট্রি ও বাংলা-আরবি ফন্ট সংরক্ষিত। অডিও আলাদাভাবে সংরক্ষণ করুন।' : failure ? 'Chrome বা Safari-তে ইন্টারনেট দিয়ে খুলে আবার চেষ্টা করুন।' : 'প্রথমবার ইন্টারনেট সংযোগ রাখুন।';
+    info.textContent = ready ? 'দোয়া, ফন্ট, নামাজের গণনা, কিবলা ও ক্যালেন্ডার সংরক্ষিত। অডিও আলাদাভাবে সংরক্ষণ করুন।' : failure ? 'Chrome বা Safari-তে ইন্টারনেট দিয়ে খুলে আবার চেষ্টা করুন।' : 'প্রথমবার ইন্টারনেট সংযোগ রাখুন।';
     retry.hidden = busy || ready || !failure || !('serviceWorker' in navigator) || !navigator.onLine;
   }
   function ask(worker, type) {
@@ -34,7 +34,7 @@
   retry.addEventListener('click',() => prepare(true));
   window.addEventListener('online',() => {draw();if(!ready) prepare(true);});
   window.addEventListener('offline',draw);
-  if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('controllerchange',() => {if (!busy) prepare();});
+  if ('serviceWorker' in navigator) { let hadController=!!navigator.serviceWorker.controller; navigator.serviceWorker.addEventListener('controllerchange',() => { if(hadController&&navigator.onLine){location.reload();return} hadController=true;if(!busy)prepare();}); }
   document.addEventListener('visibilitychange',() => {if(document.visibilityState === 'visible' && !busy) prepare();});
   prepare();
 })();

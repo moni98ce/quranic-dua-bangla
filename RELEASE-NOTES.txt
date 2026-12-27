@@ -1,8 +1,14 @@
-Quranic Dua Bangla — Version 1.4 Arabic Audio
-- All original Version 1.3 Arabic and Bangla text and references are unchanged (165 entries).
-- Mishary Rashid Alafasy human recitation from Al Quran Cloud / Islamic Network. All 213 unique referenced ayahs are mapped; entries containing excerpts play the associated complete verses, not clipped excerpts.
-- To listen online: open any dua and select Arabic recitation.
-- To listen without internet: while online, save individual entries or go to Settings > save all Arabic audio. Test playback in airplane mode before relying on the offline audio.
-- The original provider serves audio directly; recordings are not republished or packaged. A device with restricted cache/storage may not retain or play all files offline; opaque responses cannot be validated by JavaScript. Real-device Android/iOS playback testing is still required.
-- Bengali pronunciation and meaning remain text only, as requested. No AI-generated voices, ads, or fees have been added.
-- Hosting: extract all files into the existing repository root, preserving names. Commit changes; do not upload ZIP as a single file. Verify the GitHub Pages deployment succeeds, then reopen the installed app. If it is still on an old version, reload online and close/reopen it. Keep old repository commit as backup. Test online/offline before wider distribution.
+Quranic Dua Bangla – Version 1.5
+New
+- Offline prayer times and next-prayer countdown, computed locally with Adhan JS 4.4.6 (MIT); no external API required.
+- City selection (34 presets), optional GPS, or custom coordinates and IANA time zone. GPS uses device time zone. Location is saved only on this device; clear it under Location.
+- Hanafi and earlier Asr methods, nine calculation methods, high-latitude rules. Default is Hanafi; city preset suggests a calculation method. In polar conditions with undefined times, consult your mosque. Calculated start times are not mosque congregation times.
+- Qibla bearing clockwise from true north. Static compass works offline; optional live compass requires supporting hardware, browser permission, portrait/flat orientation. iOS magnetic heading may need manually entered local declination. Compass accuracy depends on device/environment.
+- Calculated Hijri civil calendar with month navigation, Gregorian day labels, adjustable ±2 days, and evening rollover after calculated Maghrib when a location is saved. Not an official moon-sighting calendar.
+Preserved
+- Exact Version 1.4 dua data, fonts, favorites, search, references, settings, and all 165 Arabic audio mappings. Arabic audio is optionally saved separately from the third-party CDN; storage/browser limitations still apply. No AI voices, ads, or fees.
+Testing
+- Verified 136 city/date cases and 1825 calendar cases, Qibla references, seasonal/DST dates, International Date Line and polar failure. Sample Toronto and Dhaka prayer time comparisons with AlAdhan were within 1 minute; timing methods differ by institution. DOM emulation checked all 165 dua detail pages and new views; native Android/iOS GPS, compass, and offline media playback still require device testing.
+Deployment
+- Extract the ZIP, upload all files from its root into the existing GitHub repository root, commit directly to main and wait for the green Pages deployment. Do NOT upload the ZIP itself. Keep the previous commit for rollback. Reopen and refresh twice online if old app cache remains; do not clear site data unnecessarily, as that may erase favorites/audio.
+- After the offline-ready message, save a city, enable airplane mode and check prayer times, countdown, Hijri calendar and static Qibla. Then test live compass with sensor permission. Separately download Arabic audio and test playback. New feature code and fonts are cached automatically; audio requires user-initiated saving. 
