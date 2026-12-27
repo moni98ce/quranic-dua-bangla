@@ -1,0 +1,8 @@
+Quranic Dua Bangla — Version 1.4 Arabic Audio
+- All original Version 1.3 Arabic and Bangla text and references are unchanged (165 entries).
+- Mishary Rashid Alafasy human recitation from Al Quran Cloud / Islamic Network. All 213 unique referenced ayahs are mapped; entries containing excerpts play the associated complete verses, not clipped excerpts.
+- To listen online: open any dua and select Arabic recitation.
+- To listen without internet: while online, save individual entries or go to Settings > save all Arabic audio. Test playback in airplane mode before relying on the offline audio.
+- The original provider serves audio directly; recordings are not republished or packaged. A device with restricted cache/storage may not retain or play all files offline; opaque responses cannot be validated by JavaScript. Real-device Android/iOS playback testing is still required.
+- Bengali pronunciation and meaning remain text only, as requested. No AI-generated voices, ads, or fees have been added.
+- Hosting: extract all files into the existing repository root, preserving names. Commit changes; do not upload ZIP as a single file. Verify the GitHub Pages deployment succeeds, then reopen the installed app. If it is still on an old version, reload online and close/reopen it. Keep old repository commit as backup. Test online/offline before wider distribution.

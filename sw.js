@@ -1,9 +1,10 @@
 /* All Quranic dua data and fonts are stored together as one version. */
 const PREFIX = 'quran-dua-offline-';
-const CACHE = PREFIX + 'v5-indopak';
-const FILES = ['index.html','privacy.html','app.js','data.js','offline.js','manifest.json','icon-192.png','icon-512.png','NotoSansBengali-Regular.ttf','NotoSansBengali-Bold.ttf','IndoPak-Nastaleeq-WL-v4.2.1.woff2','credits.html','audit.html','OFL.txt'];
+const CACHE = PREFIX + 'v7-arabic-audio';
+const FILES = ['index.html','privacy.html','app.js','data.js','offline.js','manifest.json','icon-192.png','icon-512.png','NotoSansBengali-Regular.ttf','NotoSansBengali-Bold.ttf','IndoPak-Nastaleeq-WL-v4.2.1.woff2','credits.html','audit.html','OFL.txt','audio.js','audio-data.js','audio.css'];
 const URLS = FILES.map(file => new URL(file, self.registration.scope).href);
 const INDEX = URLS[0];
+const AUDIO_CACHE='dua-audio-alafasy-v1:'+new URL(self.registration.scope).pathname;
 async function completeCache() {
   const cache = await caches.open(CACHE);
   return (await Promise.all(URLS.map(url => cache.match(url)))).every(Boolean);
@@ -26,6 +27,10 @@ self.addEventListener('activate', event => event.waitUntil((async () => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
+  if (request.method === 'GET' && url.origin === 'https://cdn.islamic.network' && /^\/quran\/audio\/64\/ar\.alafasy\/\d+\.mp3$/.test(url.pathname) && url.searchParams.get('dua_audio_cache') === '1') {
+    event.respondWith((async()=>{const cached=await (await caches.open(AUDIO_CACHE)).match(url.origin+url.pathname);return cached||Response.error()})());
+    return;
+  }
   if (request.method !== 'GET' || url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;
   const key = request.mode === 'navigate' ? (['privacy.html','credits.html','audit.html'].some(f=>url.pathname.endsWith('/'+f)) ? new URL(url.pathname.split('/').pop(), self.registration.scope).href : INDEX) : URLS.find(asset => asset === url.href);
   if (!key) return;

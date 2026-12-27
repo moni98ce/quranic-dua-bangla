@@ -7,7 +7,7 @@
   function draw() {
     box.dataset.state = ready ? 'ready' : failure ? 'error' : 'waiting';
     label.textContent = ready ? (navigator.onLine ? 'অফলাইনে ব্যবহারের জন্য প্রস্তুত' : 'অফলাইন মোড চালু') : failure ? 'অফলাইন সুবিধা এখনও প্রস্তুত নয়' : 'অফলাইনের জন্য সংরক্ষণ করা হচ্ছে…';
-    info.textContent = ready ? '১৬৫টি এন্ট্রি ও বাংলা-আরবি ফন্ট সংরক্ষিত। ইন্টারনেট ছাড়াও পড়ুন।' : failure ? 'Chrome বা Safari-তে ইন্টারনেট দিয়ে খুলে আবার চেষ্টা করুন।' : 'প্রথমবার ইন্টারনেট সংযোগ রাখুন।';
+    info.textContent = ready ? '১৬৫টি এন্ট্রি ও বাংলা-আরবি ফন্ট সংরক্ষিত। অডিও আলাদাভাবে সংরক্ষণ করুন।' : failure ? 'Chrome বা Safari-তে ইন্টারনেট দিয়ে খুলে আবার চেষ্টা করুন।' : 'প্রথমবার ইন্টারনেট সংযোগ রাখুন।';
     retry.hidden = busy || ready || !failure || !('serviceWorker' in navigator) || !navigator.onLine;
   }
   function ask(worker, type) {
