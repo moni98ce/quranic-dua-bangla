@@ -1,3 +1,10 @@
+Quranic Dua Bangla — Version 2.4
+- Bengali-script reading aid for all 114 surahs / 6,236 verses. Separate bundled file; no changes to prior Arabic, meaning or audio.
+- Reading order Arabic → Bengali pronunciation → Bengali meaning. Optional persistent pronunciation visibility control, works without restarting ongoing recitation; current-ayah highlight and auto-scroll keep the whole verse card together.
+- Source and MIT license credited; 21 lines edited for visible defects/known omissions and Fatiha. Verse count and IDs verified. Not a qualified religious proofread: full Bengali transcription requires qualified review before public release.
+- All 54 offline app-cache assets, prior functions and user data preserved; audio still requires prior user-initiated saving.
+- Upload all extracted files to GitHub main; no live deployment made.
+--- Prior release ---
 Quranic Dua Bangla — Version 2.3
 - Full Quran synchronized verse playback: use exact global ayah IDs and each reciter's individual ayah recordings, not estimated timestamps. Highlight the current verse on actual playing, auto-scroll across 25-verse pages, clear on end/stop/error, optional auto-scroll toggle, floating pause/resume and stop, single-ayah playback.
 - Verified and corrected two legacy ayah edition paths (Abdul Basit murattal and Muhammad Ayyoub); existing full-surah MP3 routes preserved. All four CDN example ayah URLs returned HTTP 200. Some ayah clips may include opening invocations.

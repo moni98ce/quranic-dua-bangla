@@ -1,0 +1,8 @@
+Bengali-script transliteration reading aid — V2.4
+Source: Khalid Hassan, al_quran, lib/src/data/full_quran_data.dart, pronunciation_bn field.
+Repository: https://github.com/Khalidhassan3011/al_quran
+Revision: b2fd1a6706d475a5aefb1e93a9eae7310333dc90
+MIT license notice supplied verbatim separately. The repository does not identify a dedicated Bengali transliteration editor or independent religious review.
+Imported by surah and verse number; 114 surahs, 6,236 verses, consecutive global IDs, matching verse counts; compared Indo-Pak word-letter sequences with the existing text (six minor orthography exceptions inspected). No original Arabic or Bengali translation changed.
+Whitespace normalized. 21 verse entries manually corrected for missing, duplicate, wrong, incomplete or visibly corrupted readings; includes seven Fatiha entries. Corrections: 1:1, 1:2, 1:3, 1:4, 1:5, 1:6, 1:7, 6:162, 7:116, 9:87, 10:63, 20:47, 26:1, 26:162, 26:227, 33:36, 38:51, 40:27, 40:28, 83:2, 97:5.
+This is a provisional reading aid, NOT certified recitation or a substitute for tajwid/makhraj. The full source has not received qualified, verse-by-verse review; errors may remain. Have a qualified Bengali-speaking Quran teacher review before public release. Retain authentic Arabic and existing human reciter audio.
