@@ -1,3 +1,15 @@
+Quranic Dua Bangla — Version 2.3
+- Full Quran synchronized verse playback: use exact global ayah IDs and each reciter's individual ayah recordings, not estimated timestamps. Highlight the current verse on actual playing, auto-scroll across 25-verse pages, clear on end/stop/error, optional auto-scroll toggle, floating pause/resume and stop, single-ayah playback.
+- Verified and corrected two legacy ayah edition paths (Abdul Basit murattal and Muhammad Ayyoub); existing full-surah MP3 routes preserved. All four CDN example ayah URLs returned HTTP 200. Some ayah clips may include opening invocations.
+- Original continuous surah MP3 playback, imports and previous cache retained without synchronization. Separate user-initiated ayah cache/download/cancel/remove, offline playback subject to browser storage and opaque audio response limitations. No rehosting or synthetic audio.
+- All prior features and content preserved; new cache version delivers code. Automated regression and mocked playback tests; real phone playback/offline testing outstanding.
+--- Prior release ---
+Quranic Dua Bangla — Version 2.2
+- During “সব হরফ” (all letters), the large letter, selected tile, counter, optional revealed letter name, navigation and individual audio controls now update to match the current audio clip. Works in all four modes: names, fatha, kasra, damma.
+- Stop or completion retains the currently displayed letter. Listening quiz continues to hide the answer until the user responds.
+- All prior content and assets, 125 audio clips, offline architecture and previous settings are unchanged. A fresh service-worker cache version delivers the new code.
+- Automated DOM/audio-sequence tests passed all 112 letter/mode combinations, synchronization, stop, navigation, prior app regression and cache manifest checks; real Android/iPhone testing remains outstanding.
+--- Prior release ---
 Quranic Dua Bangla — Version 2.1
 NEW
 - 125 real human voice clips: 28 letter names, 84 single-vowel examples (28 each with fatha, kasra, damma), independent hamza name and 12 representative tanween, sukun, shadda and madd examples. Provenance: Qamar Apps, Mufti Mohammed Ghiyas Mohiuddin; CC BY-SA 4.0, clips provided by Quran Plus School. Original MP3 bytes preserved as base64. A per-clip source/label/hash CSV and licence attribution are included.

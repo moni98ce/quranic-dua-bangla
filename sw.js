@@ -1,6 +1,6 @@
 /* All Quranic dua data and fonts are stored together as one version. */
 const PREFIX = 'quran-dua-offline-';
-const CACHE = PREFIX + 'v14-kids-audio';
+const CACHE = PREFIX + 'v16-quran-ayah-sync';
 const FILES = ['index.html','privacy.html','app.js','data.js','offline.js','manifest.json','icon-192.png','icon-512.png','NotoSansBengali-Regular.ttf','NotoSansBengali-Bold.ttf','IndoPak-Nastaleeq-WL-v4.2.1.woff2','credits.html','audit.html','OFL.txt','audio.js','audio-data.js','audio.css','adhan.js','prayer-core.js','prayer-ui.js','prayer.css','ADHAN-LICENSE.txt','devotion-data.js','devotion-ui.js','devotion.css','NotoNaskhArabic-Regular.ttf','NOTO-ARABIC-LICENSE.txt','quran-full-data.js','quran-full-ui.js','quran-full.css','DigitalKhattIndoPak-VF.woff2','DIGITALKHATT-MIT.txt','DIGITALKHATT-OFL.txt','learning.css','learning-data.js','learning-core.js','learning-ui.js','pilgrim.css','pilgrim-data.js','pilgrim-ui.js','azan-core.js','azan-ui.js','azan.css','azan-regular.mp3','azan-fajr.mp3','AZAN-AUDIO-LICENSE.txt','kids-audio-data.js','kids-audio-ui.js','kids-audio.css','KIDS-AUDIO-LICENSE.txt','KIDS-AUDIO-SOURCES.csv'];
 const URLS = FILES.map(file => new URL(file, self.registration.scope).href);
 const INDEX = URLS[0];
@@ -29,6 +29,11 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   if (request.method === 'GET' && url.origin === 'https://cdn.islamic.network' && /^\/quran\/audio\/64\/ar\.alafasy\/\d+\.mp3$/.test(url.pathname) && url.searchParams.get('dua_audio_cache') === '1') {
     event.respondWith((async()=>{const cached=await (await caches.open(AUDIO_CACHE)).match(url.origin+url.pathname);return cached||Response.error()})());
+    return;
+  }
+  // User-initiated personal ayah cache; preserve the older full-surah and dua caches.
+  if (request.method === 'GET' && url.origin === 'https://cdn.islamic.network' && /^\/quran\/audio\/(128\/(ar\.alafasy|ar\.hudhaify|ar\.muhammadayyoub)|192\/ar\.abdulbasitmurattal)\/[1-9]\d*\.mp3$/.test(url.pathname) && url.searchParams.get('quran_ayah_cache') === '1') {
+    event.respondWith((async()=>{const cached=await (await caches.open('quran-ayah-personal-audio-v1:'+new URL(self.registration.scope).pathname)).match(url.origin+url.pathname);return cached||Response.error()})());
     return;
   }
   if (request.method !== 'GET' || url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;

@@ -23,6 +23,10 @@ const KidAudio=(()=>{
     blob=makeURL(id);player.src=blob;player.playbackRate=rate;player.preservesPitch=true;player.webkitPreservesPitch=true;
     player.onended=()=>{if(token!==generation)return;if(++position<queue.length){timer=setTimeout(()=>{if(token===generation)current()},450)}else{stop(false);announce('শোনা শেষ। আবার অনুশীলন করো।')}};
     player.onerror=()=>{if(token===generation){stop(false);announce('অডিও বাজানো যায়নি। অফলাইন প্রস্তুত অবস্থাটি পরীক্ষা করো।')}};
+    // Synchronize the flashcard at the beginning of each letter's playback.
+    // Never show the answer while the listening quiz is active.
+    const letter=/^(single|fatha|kasra|damma)-(\d+)$/.exec(id);
+    if(letter&&!quizActive())Pilgrim.syncLetterAudio(Number(letter[2]),letter[1]);
     // During quiz, do not reveal the answer in status.
     announce(quizActive()?'মন দিয়ে শোনো…':'শোনো: '+label(id)+(queue.length>1?' · '+bn(position+1)+' / '+bn(queue.length):''));
     const a=player.play();if(a?.catch)a.catch(()=>{if(token===generation){stop(false);announce('শুনতে আবার বাটন চাপো।')}});
