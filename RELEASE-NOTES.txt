@@ -1,3 +1,21 @@
+Quranic Dua Bangla — Version 2.1
+NEW
+- 125 real human voice clips: 28 letter names, 84 single-vowel examples (28 each with fatha, kasra, damma), independent hamza name and 12 representative tanween, sukun, shadda and madd examples. Provenance: Qamar Apps, Mufti Mohammed Ghiyas Mohiuddin; CC BY-SA 4.0, clips provided by Quran Plus School. Original MP3 bytes preserved as base64. A per-clip source/label/hash CSV and licence attribution are included.
+- Each letter tile plays the selected mode, pronunciation/repeat 3/slow 0.75/all 28 sequential/stop controls. Separate ten-question listening quiz (4 randomized choices, four modes, repeat, non-persistent score, no mic, no child data). Short-surah shortcuts reuse existing Quran reader with four reciters; each Quran surah still needs separate save for offline audio.
+- All kids recordings, data, fonts and features cached for offline use. Free, ad-free, no synthetic speech.
+- Preserves previous Quran text, prayer calculations, du'as, devotional material, azan MP3s and preferences. Previous azan foreground-only/PWA restriction remains. Independent religious and native-device audio testing is still required. Automated DOM tests passed all previous modules, new letter playback controls, all 10 quiz questions and surah shortcuts; all 125 MP3s decoded successfully and matched source hashes. All 51 app-cache assets are present. Browser executable unavailable, so real device/offline playback has not been tested.
+DEPLOY
+Extract ZIP; upload every file to GitHub repository root, commit main and let Pages deploy. Existing link unchanged. Reopen online and confirm version 2.1 and offline ready, then test in airplane mode. No live deployment made.
+--- Prior release ---
+Quranic Dua Bangla — Version 2.0
+NEW
+- Azan panel on home and settings; five daily prayer toggles, master opt-in, current session activation, next enabled prayer time, manual preview and stop, volume. Uses existing location, timezone and prayer calculation settings. No sunrise alarm.
+- Separate human-source general and Fajr recordings, bundled MP3 files with verified CC BY 3.0 attribution. Offline cache includes both recordings. Range request support for cached azan MP3s.
+- Foreground only: automatic playback requires opt-in, a user gesture in each new session, open/visible app, and browser playback permission. Does not promise notification or alarm when closed, locked, suspended or backgrounded. No replay of missed alarms on wake, recent per-prayer deduplication, manual retry if playback blocked.
+- Existing previous-release data, calculations, reciters and user settings preserved. Old Quran audio still requires separate online download; no new AI audio.
+DEPLOY
+Extract ZIP root; upload all files into same GitHub repository root; commit to main and wait until Pages build succeeds. Reopen same HTTPS link online and wait for offline ready. Check version 2.0; use Azan menu and choose location, opt in, activate session, listen/test and turn on airplane mode to test both clips. Device media volume/permissions apply. No live deployment made. Actual Android/iPhone playback remains untested; independent content review recommended.
+--- Previous version release notes ---
 Quranic Dua Bangla — Version 1.9
 NEW
 - Hajj guide: Tamattu, Qiran and Ifrad selector with distinct intention/arrival notes, explicit Hanafi-vs-other-school Qiran difference, 8–13 Dhul Hijjah day-by-day outline including Arafat, Muzdalifah, Mina, Jamarat, hady, haircut, Tawaf Ifada, Sa'i and farewell tawaf. Sources: official Nusuk, Quran 2:196–203/3:97, Sahih Muslim 1218a, Bukhari 1524/1549/305/1755, Abu Dawud 1892 and Al-Hidayah. Menstruation and special circumstances note; current travel permits must be checked officially.

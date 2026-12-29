@@ -1,0 +1,16 @@
+Quranic Dua Bangla v2.1 — children's pronunciation audio attribution
+
+Original recording: Al Qaida Al Nooraniya / Noorani Qaida (Indian Edition)
+Producer and rights attribution: Qamar Apps
+Voice: Mufti Mohammed Ghiyas Mohiuddin, Madrasa Arabia Hifzul Quraan, India.
+Original publication: https://apps.apple.com/us/app/noorani-qaida-indian-edition/id1063165689
+Publisher's lesson: https://www.youtube.com/watch?v=vXbXoKe05oU
+Intermediate source (audio clips and manifest): Quran Plus School Digital Qaida
+https://quranplusschool.com/qaida-classroom?aud=adults
+https://quranplusschool.com/assets/qaida-audio/manifest.json
+Licence: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Quran Plus School states it clipped recordings to fit its lesson boxes and evened the volume, under CC BY-SA 4.0. This app uses only 125 of those Qamar Apps MP3 clips, not any Quran-word clips credited to another source. Each clip's original bytes are preserved, packaged as base64 for cacheable offline playback, and decoded locally. Slow mode alters playback speed, not the embedded recording. All audio clips and further adapted copies of the clips are licensed CC BY-SA 4.0. The app does not imply endorsement. This app implements its own separate interface and Bengali instruction; no copied website layout or application code.
+KIDS-AUDIO-SOURCES.csv lists one-to-one display label, source manifest key, original MP3 URL, duration and SHA256. Source labels in Indo-Pak orthography (ک/ہ/ی and ۡ) are normalized to corresponding Arabic letter forms on this app's cards. The madd-u source includes a silent terminal alif. Independent listening and qualified teacher review of all clips has not been performed; source descriptions, label mapping, media format, duration and checksums were checked.
+No AI voices. No new bundled Quran surah recordings: the existing Quran reader's four human reciters remain available; save each surah online for offline listening.

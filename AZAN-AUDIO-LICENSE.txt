@@ -1,0 +1,17 @@
+Version 2.0 — Adhan audio attribution
+Both recordings are human calls to prayer as identified by their original sources; no AI-generated voice.
+azan-regular.mp3
+Title: Call to prayer from the Prophet's Mosque
+Credit: ejaz215 (recordist/source author; the individual muezzin is not identified).
+Source: https://commons.wikimedia.org/wiki/File:33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg
+Original: https://freesound.org/people/ejaz215/sounds/33937/
+License: Creative Commons Attribution 3.0 Unported — https://creativecommons.org/licenses/by/3.0/
+Changes: entire OGG recording converted to mono 80 kbps MP3 (no content edits).
+azan-fajr.mp3
+Title: Eid al-Fitr Fajr azan at Malmö Mosque - 19 August 2012
+Credit: Islamic Center Malmö. Source identifies Besim Azemi.
+Source: https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_Fajr_azan_at_Malm%C3%B6_Mosque_-_19_August_2012.webm
+Original: https://www.youtube.com/watch?v=0IHfm4Y82xA
+License: Creative Commons Attribution 3.0 Unported — https://creativecommons.org/licenses/by/3.0/
+Changes: entire audio track extracted from WebM and converted to mono 80 kbps MP3; video omitted. Ambient sounds remain.
+No endorsement implied. Source provenance and licenses checked; independent qualified review of the spoken content remains outstanding.
