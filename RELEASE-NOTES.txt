@@ -1,14 +1,15 @@
-Quranic Dua Bangla – Version 1.5
-New
-- Offline prayer times and next-prayer countdown, computed locally with Adhan JS 4.4.6 (MIT); no external API required.
-- City selection (34 presets), optional GPS, or custom coordinates and IANA time zone. GPS uses device time zone. Location is saved only on this device; clear it under Location.
-- Hanafi and earlier Asr methods, nine calculation methods, high-latitude rules. Default is Hanafi; city preset suggests a calculation method. In polar conditions with undefined times, consult your mosque. Calculated start times are not mosque congregation times.
-- Qibla bearing clockwise from true north. Static compass works offline; optional live compass requires supporting hardware, browser permission, portrait/flat orientation. iOS magnetic heading may need manually entered local declination. Compass accuracy depends on device/environment.
-- Calculated Hijri civil calendar with month navigation, Gregorian day labels, adjustable ±2 days, and evening rollover after calculated Maghrib when a location is saved. Not an official moon-sighting calendar.
-Preserved
-- Exact Version 1.4 dua data, fonts, favorites, search, references, settings, and all 165 Arabic audio mappings. Arabic audio is optionally saved separately from the third-party CDN; storage/browser limitations still apply. No AI voices, ads, or fees.
-Testing
-- Verified 136 city/date cases and 1825 calendar cases, Qibla references, seasonal/DST dates, International Date Line and polar failure. Sample Toronto and Dhaka prayer time comparisons with AlAdhan were within 1 minute; timing methods differ by institution. DOM emulation checked all 165 dua detail pages and new views; native Android/iOS GPS, compass, and offline media playback still require device testing.
-Deployment
-- Extract the ZIP, upload all files from its root into the existing GitHub repository root, commit directly to main and wait for the green Pages deployment. Do NOT upload the ZIP itself. Keep the previous commit for rollback. Reopen and refresh twice online if old app cache remains; do not clear site data unnecessarily, as that may erase favorites/audio.
-- After the offline-ready message, save a city, enable airplane mode and check prayer times, countdown, Hijri calendar and static Qibla. Then test live compass with sensor permission. Separately download Arabic audio and test playback. New feature code and fonts are cached automatically; audio requires user-initiated saving. 
+Quranic Dua Bangla — Version 1.7
+NEW FULL QURAN READER
+- All 114 surahs and 6,236 numbered ayahs in Indo-Pak Hafs script (DigitalKhatt font/text), with Bengali meanings and footnotes from QuranEnc's Rowwad Translation Center, v1.1.4. Source translation text and footnotes retained unchanged.
+- Surah list; search by surah, reference (e.g. 2:255), Arabic/Bengali text; jump to ayah; 25-ayah pages; bookmarks and resume last verse. Separate Basmala display where applicable.
+- Real reciters: Mishary Rashid Alafasy, Abdul Basit Abdus Samad (murattal), Ali Abdurrahman Al-Huthaify, Muhammad Ayyub. On-demand whole-surah and individual-ayah playback from the original CDN. Personal whole-surah offline audio storage: try download; if blocked by provider's cross-origin policy, open/download the MP3 and import it. Only the imported/downloaded surah-reciter combination can play offline. Audio not bundled/rehosted; no artificial voice.
+- All text, fonts and app features included in offline service-worker file list. Free, no ads, no login.
+PRESERVED
+- All prior 165 Quranic supplications, prior audio feature, tasbih, 99 names, masnun duas, morning/evening dhikr, prayer times, Qibla and Hijri calendar; same domain and local storage keys.
+VALIDATION
+- 114 chapters / 6,236 verse keys matched to two source datasets. Bengali source translation and footnotes matched exactly in a round-trip check (1,219 nonempty footnotes). The Arabic source uses Indo-Pak orthographic conventions; 6,157 normalized letter strings match the earlier corpus, with 79 orthographic differences flagged for independent review. Source Fatiha Basmala is numbered 1:1 and final two source segments grouped as 1:7 to align numbering. Not a claim of independent qari certification. Qualified qari review and actual Android/iPhone font rendering, service-worker install and audio playback tests remain necessary. DOM-emulation checks passed full Quran navigation/search/bookmarks and legacy features including all 165 dua pages. The full browser test could not run because Chromium executable was unavailable. Four full-surah edition catalogs each list 114 surahs; first surah URLs responded with audio MIME type. Not all recordings listened to.
+RIGHTS / ATTRIBUTION
+- DigitalKhatt Arabic corpus (MIT) and IndoPak font (SIL OFL); licenses included. QuranEnc Bengali Rowwad v1.1.4 translation terms require attribution, unaltered source and monitoring publisher updates. See credits.html and BENGALI-TRANSLATION-SOURCE.csv.
+- Al Quran Cloud / Islamic Network source terms permit personal/educational streaming and downloading; recordings remain rights holders' property. No blanket redistribution licence. Verify written authorization for broad redistribution, commercial use or offline audio bundling. Old legacy IndoPak font has conflicting embedded notice vs public redistribution guidance; obtain written confirmation of the previous font before wide distribution/Play Store.
+DEPLOY
+Extract all files at the ZIP root, upload into existing repository root (do not upload ZIP itself), commit to main and wait for Pages deployment. Open the same HTTPS URL online, refresh; look for 1.7 and offline-ready message. Install/update and verify airplane mode; audio requires separate download/import. Do not clear existing site storage unnecessarily (favorites, settings and downloaded audio could be lost). Retain old commit for rollback. This package has not been deployed to GitHub.
