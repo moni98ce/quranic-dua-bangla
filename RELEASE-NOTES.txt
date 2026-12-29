@@ -1,3 +1,32 @@
+Quranic Dua Bangla — Version 1.9
+NEW
+- Hajj guide: Tamattu, Qiran and Ifrad selector with distinct intention/arrival notes, explicit Hanafi-vs-other-school Qiran difference, 8–13 Dhul Hijjah day-by-day outline including Arafat, Muzdalifah, Mina, Jamarat, hady, haircut, Tawaf Ifada, Sa'i and farewell tawaf. Sources: official Nusuk, Quran 2:196–203/3:97, Sahih Muslim 1218a, Bukhari 1524/1549/305/1755, Abu Dawud 1892 and Al-Hidayah. Menstruation and special circumstances note; current travel permits must be checked officially.
+- Umrah: six preparation-to-Tahallul cards; Arabic Talbiyah, selected Tawaf and Safa/Marwa supplications, Bengali pronunciation/meaning and refs. Separate 0–7 Tawaf and Sa'i counters, direction display, undo, confirm-reset, local checklists. Hajj Ifada/Sa'i counters scoped to selected mode. Optional Day 13 labeled; completion markers/counters are aids and not religious certification.
+- Kids: 12 short original Bengali lessons (Allah, five pillars, six beliefs, Prophet, Quran, prayer, parents, truth, greetings, food, Ramadan, Hajj); individual actions, 28 Arabic letter flashcards plus three harakat, 8 daily duas from existing verified-source data and 15 multiple-choice quiz questions with answer feedback, retry and review. Local lesson progress/reset; quiz answers in memory only; no tracking, accounts, child identity or new audio.
+- All new source content, styles and UI in offline manifest; text fully offline after install. Prior Quran audio rules unchanged (individual download/import where required). Free, no ads, no registration.
+QA
+- Existing 165 dua pages, full Quran 114 surahs/6236 ayahs, four qaris, search/bookmarks, tasbih, 99 names, dhikr, prayer/calendar/Qibla, prayer learning, janazah, Ramadan and zakat tests all passed again.
+- Screen/DOM tests: six Umrah stages, ten Hajj cards and three modes, 0–7 limits, separate mode counters, Sa'i direction, persisted and reset checks, 12 lessons, 28 letters with harakat, 8 duas, all 15 quiz answers plus review/retry/reset. No independent religious certification; qualified scholar/qari review recommended before broad publication. Actual mobile browser rendering, offline installation and audio playback remain untested.
+- No changes to prior Arabic/translation data, reciter mappings, worship calculations, V1.8 learning data/logic, icons or local storage keys. Previous licenses/attribution (including legacy font ambiguity and recordings' rights) remain in credits.
+DEPLOY
+Extract all files from ZIP root, upload into GitHub repository root, commit main, wait for successful Pages build. Open same existing HTTPS link online, confirm v1.9 and offline-ready message, test in airplane mode. Preserve previous commit for rollback. No live deployment made.
+--- Previous version release notes ---
+Quranic Dua Bangla — Version 1.8
+NEW
+- Beginner salah guide, Hanafi framework, wudu, five daily prayers/rakat table, interactive 2/3/4-rakat fard, 2-rakat sunnah/nafl and three-rakat Hanafi Witr lesson. Arabic, Bengali pronunciation and meaning, references. Quran excerpts use the existing full Quran dataset; other prayers use Noto Naskh Arabic. Bengali pronunciation is approximate.
+- Janazah: four takbirs, adult male/female and boy/girl duas. Pronoun adaptations and companion/scholar statements labeled; madhhab differences noted. 
+- Ramadan: dynamic Hijri year (current/upcoming and selectable), calculated first fast, editable local moon-sighting start and 29/30-day length. Fajr and Maghrib using the existing Adhan calculation, location, timezone and high-latitude settings. Local mosque timetable takes priority. No fabricated time if calculation unavailable.
+- Zakat: local-only estimate with manual price per gram, gold/silver choice, two nisab weight standards, eight currencies, six asset fields, allowable debt deduction, Hawl acknowledgment and 2.5% calculation; no live prices. Amounts never persist or transmit. Simplified monetary asset calculation, not a fatwa.
+- Still free, offline after initial cache, ad-free; no new external runtime libraries. Quran audio separately saved/imported as in v1.7.
+QA
+- DOM-emulation tests passed all 165 legacy dua pages, old prayer/qibla/calendar, tasbih, 99 names, 36 dhikr/dua entries, full Quran navigation, 114 surahs and 6236 references, four qaris, bookmarks, search, and new views.
+- Salah Witr progression, janazah pronoun switching, Ramadan 29/30-day rows and date override; Ramadan timing tested Toronto, Dhaka, Sylhet, Paris, Singapore, Auckland. Nisab boundary, invalid input and arithmetic tested.
+- Existing text, Quran, recitations, religious data files, prayer calculations, settings, bookmarks and local storage preserved. Browser/device installation, visual rendering, actual playback and offline end-to-end testing remain outstanding (browser executable unavailable).
+- New worship content is introductory, sourced and not certified by an independent scholar. Review before wide distribution. Legacy font/audio rights caveats in previous notes and credits still apply.
+DEPLOY
+Extract all files at ZIP root to existing GitHub Pages repo; commit main; wait for successful deployment. Open the same link online and verify version 1.8 and offline-ready status. Test airplane mode. Keep prior commit for rollback. No live deployment made here.
+
+--- Version 1.7 previous release notes ---
 Quranic Dua Bangla — Version 1.7
 NEW FULL QURAN READER
 - All 114 surahs and 6,236 numbered ayahs in Indo-Pak Hafs script (DigitalKhatt font/text), with Bengali meanings and footnotes from QuranEnc's Rowwad Translation Center, v1.1.4. Source translation text and footnotes retained unchanged.
