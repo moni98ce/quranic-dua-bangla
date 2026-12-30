@@ -1,3 +1,9 @@
+Siratul Mustaqim (সিরাতুল মুস্তাকীম) — Version 2.5
+- Rebrand from Quranic Dua Bangla; Bengali and English name, tagline, home heading, browser title, install metadata, new original gold-and-emerald mihrab/open-book/path logo for 512, 192 and 180 px, Android maskable icons and Apple touch icon.
+- No URL, start_url, scope, service worker registration scope, audio cache names, localStorage keys or content changes. Existing user data and feature code retained. App-shell cache bumped to v18; all 55 cached files incl. new icon.
+- Free and ad-free, offline text and separately saved recitation as before; no analytics or new permission. Bengali pronunciation remains a provisional reading aid, not independently Qari-reviewed.
+- Existing installed icons/name may take time to refresh depending on OS/browser; first open online and wait for offline readiness. Existing app URL remains the same on GitHub Pages; no live deployment performed.
+--- Prior release ---
 Quranic Dua Bangla — Version 2.4
 - Bengali-script reading aid for all 114 surahs / 6,236 verses. Separate bundled file; no changes to prior Arabic, meaning or audio.
 - Reading order Arabic → Bengali pronunciation → Bengali meaning. Optional persistent pronunciation visibility control, works without restarting ongoing recitation; current-ayah highlight and auto-scroll keep the whole verse card together.
